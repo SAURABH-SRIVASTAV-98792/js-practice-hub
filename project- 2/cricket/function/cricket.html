@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Cricket</title>
+    <link rel="stylesheet" href="cricket.css">
+</head>
+<body>
+    <h1>Bat Ball Stump Game</h1>
+    <button onclick="
+   let computerChoice = generateComputerChoice();
+    const userchoiceMsg = '';
+    let resultMsg = getResult('Bat', computerChoice);
+    showResult('Bat', computerChoice, resultMsg);
+    ">Bat</button>
+    <button
+    onclick="
+     computerChoice =  generateComputerChoice()
+     resultMsg = getResult('Ball', computerChoice);
+    showResult('Ball', computerChoice, resultMsg);
+    ">Ball</button>
+    <button 
+    onclick="
+    computerChoice =  generateComputerChoice();
+     resultMsg = getResult('Stump', computerChoice);
+    showResult('Stump', computerChoice, resultMsg);
+    ">Stump</button>
+    <script>
+         
+         function generateComputerChoice(){
+          let randomNumber = Math.random() *3;
+    
+    if(randomNumber>0 && randomNumber<=1){
+         return  'Bat';
+    }
+    else if(randomNumber>1 && randomNumber<=2){
+         return 'Ball';
+    }
+    else{
+         return 'Stump';
+    }
+         }
+         function getResult(computerMove,userMove){
+           if(userMove === 'Bat'){
+                 if(computerMove === 'Bat'){
+        return 'Match is tie';
+    }
+           else if(computerMove === 'Ball'){
+           return 'User won';
+    }
+        else{
+           return 'Comouter has won';
+    }
+           }
+           else if(userMove === 'Ball'){
+                     if(computerMove === 'Bat'){
+        return 'Computer has won';
+    }
+    else if(computerMove === 'Ball'){
+        return 'Match tie';
+    }
+    else if(computerMove === 'Stump'){
+        return 'User won';
+    }
+           }
+           else{
+                  if(computerMove === 'Bat'){
+        return 'Comouter has won';
+    }
+    else if(computerMove === 'Ball'){
+        return 'User won';
+    }
+    else if(computerMove === 'Stump'){
+        return 'Match tie';
+    }
+           }
+         }
+
+         function showResult(userMove, computerMove, result){
+                   alert(`You have choose ${userMove}. Computer choice is ${computerMove} and ${result}`);
+         }
+    </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Searching</title>
+</head>
+<body>
+    <h1>Jai mata di</h1>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <script>
+        var text = "Vinti mujh papi devta se kuch n maago";
+        document.getElementById("demo").innerHTML = text.indexOf("mujh");
+        document.getElementById("demo1").innerHTML = text.lastIndexOf("n");
+        document.getElementById("demo2").innerHTML = text.search("n");
+    </script>
+</body>
+</html>

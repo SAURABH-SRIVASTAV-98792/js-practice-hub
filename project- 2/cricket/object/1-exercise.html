@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <h1>Jai mata di</h1>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <script>
+        const person = {
+            firstName: "Agam",
+            lastName: "Srivastav",
+            age: "26",
+        };
+        person.name = function(){
+            return this.firstName + " "+ this.lastName
+        }
+        const myArraay = Object.values(person);
+        const x = person;
+        x.age = 27;
+        document.getElementById("demo").innerHTML = person.firstName + " " + person.lastName+ " is "+ person.age+ " years old maha chutiya aadmi.";
+        document.getElementById("demo1").innerHTML = "   "+ person.name();
+        document.getElementById("demo2").innerHTML = myArraay;
+    </script>
+</body>
+</html>

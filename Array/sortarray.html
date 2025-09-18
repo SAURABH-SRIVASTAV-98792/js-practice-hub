@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sorting Array</title>
+</head>
+<body>
+    <h1>Jai Mata Di</h1>
+    <p id="demo"></p>
+    <button onclick="myFunction1()">Sort Alphabetically</button>
+    <button onclick="myFunction2()">Sort Numerically</button>
+    
+    <script>
+        const points = [10,8,13,6];
+        function myFunction1(){
+            points.sort();
+            document.getElementById("demo").innerHTML = points
+        }
+        function myFunction2(){
+            points.sort(function(a,b){return a-b});
+            document.getElementById("demo").innerHTML = points
+        }
+    </script>
+</body>
+</html>
