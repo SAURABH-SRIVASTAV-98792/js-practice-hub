@@ -285,15 +285,30 @@
 
 // 5. Use `setTimeout()` to call a function after 2 seconds.
 
-setTimeout(() => {
-  console.log("Jai Mata Di");
-}, 5000);
-console.log("Prem se bolo");
+// setTimeout(() => {
+//   console.log("Jai Mata Di");
+// }, 5000);
+// console.log("Prem se bolo");
+
 // ## 🔹 5. Function this (5 Questions)
 
 // 1. What does `this` print inside a normal function vs object method?
+
+//in normal function this refers to global object
+//  in object method this refer to object
+
 // 2. Create an object with property `name` and method `sayName()` using `this`.
+
+// const person = {
+//   name: "Agam",
+//   sayName: function () {
+//     return this.name;
+//   },
+// };
+// console.log(person.sayName());
+
 // 3. Use `this` in a constructor function to assign properties.
+
 // 4. Show difference between `this` in arrow function vs normal function.
 // 5. Write a nested object → access `this` in both outer and inner methods.
 
@@ -332,9 +347,57 @@ console.log("Prem se bolo");
 // ## 🔹 9. Function Closures (5 Questions)
 
 // 1. Write a closure that remembers a variable `count` (increment each time).
+
+// function outer() {
+//   let count = 0;
+//   function inner() {
+//     console.log(count++);
+//   }
+//   return inner;
+// }
+// const output = outer();
+// output();
+// output();
+// output();
+// output();
+
 // 2. Write a closure that generates unique IDs.
+
 // 3. Create a closure `greet(name)` that remembers your name.
+
+// function outer() {
+//   let name = "Agam";
+//   function greet() {
+//     console.log(`Hi ${name}`);
+//   }
+//   return greet;
+// }
+// const message = outer();
+// message();
+
 // 4. Write a closure for private counter with `increment` and `decrement`.
+
+function counter() {
+  let count = 0;
+  function increment() {
+    count++;
+    console.log(`increment ${count}`);
+  }
+  function decrement() {
+    count--;
+    console.log(`decrement ${count}`);
+  }
+  function getCount() {
+    return count;
+  }
+}
+const result = counter();
+result();
+result();
+result();
+result();
+result();
+
 // 5. Write a closure for a simple banking system → deposit & withdraw.
 
 // ---
